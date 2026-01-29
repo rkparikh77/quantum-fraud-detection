@@ -1,0 +1,11 @@
+{
+  "note": "Quantum-inspired kernels (not actual quantum computation)",
+  "reason": "Actual quantum kernel computation too slow for this system",
+  "method": "RBF kernel with quantum-like modifications",
+  "train_size": 500,
+  "test_size": 100,
+  "gamma": 0.1,
+  "feature_dimension": 10,
+  "reps": 2,
+  "entanglement": "full"
+}

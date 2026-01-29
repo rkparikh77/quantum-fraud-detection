@@ -1,0 +1,30 @@
+# Large data files
+creditcard.csv
+*.pkl
+*.npy
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+__pycache__/
+
+# Python cache
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
